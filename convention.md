@@ -8,13 +8,28 @@ I am aware that many Java programmer especially those very senior person with tr
 
 I use several single or double characters to set up the namespace for classes/utilities/functions:
 
-* **The underscore [_]**: namespace for the following classes/utilities
-** Function interfaces
-** Array manipulations
-** Types and Instances
-** Equal/hashCode/toString
-** System methods
-* **C**: namespace for collection classes/utilities 
-* **S**: namespace for String utilities
-* **N**: namespace for Number utilities
-* **IO**: namespace for Input/Output utilities
+### **The underscore [_]** 
+
+namespace for the following classes/utilities:
+
+* Function interfaces
+* Array manipulations
+* Types and Instances
+* System methods
+* Equal/hashCode/toString
+
+### **C** 
+
+namespace for collection classes/utilities 
+
+### **S**
+
+namespace for String utilities
+
+### **N**
+
+namespace for Number utilities
+
+### **IO**
+
+namespace for Input/Output utilities
