@@ -6,6 +6,7 @@ Since the scope of the toolkit is very diverse (in fact it's your swiss knife of
 
 ## Recipes
 
+* [Coding convention and common namespaces](convention)
 * [Equal, HashCode and ToString](equal_hashcode_tostring)
 * System utilities
 * Types and instances
