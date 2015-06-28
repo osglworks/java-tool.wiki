@@ -1,1 +1,2 @@
-OSGL Tool API: http://tool.osgl.org/apidocs/
+* [API Doc](http://tool.osgl.org/apidocs/)
+* [Home](home)
