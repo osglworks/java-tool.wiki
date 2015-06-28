@@ -8,7 +8,7 @@ I am aware that many Java programmer especially those very senior person with tr
 
 I use several single or double characters to set up the namespace for classes/utilities/functions:
 
-* The underscore **_**: namespace for the following classes/utilities
+* **The underscore [_]**: namespace for the following classes/utilities
 ** Function interfaces
 ** Array manipulations
 ** Types and Instances
