@@ -16,7 +16,7 @@ namespace for the following classes/utilities:
 * Array manipulations
 * Types and Instances
 * System methods
-* Equal/hashCode/toString
+* [Equal/hashCode/toString](equal_hashcode_tostring)
 
 ### **C** 
 
