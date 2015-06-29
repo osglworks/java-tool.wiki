@@ -1,6 +1,6 @@
 # System utilities
 
-OSGL tool provides expressive way to access system functions.
+OSGL tool provides expressive way to access few commonly used system functions.
 
 ```java
 // old way
