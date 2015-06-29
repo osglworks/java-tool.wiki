@@ -8,7 +8,7 @@ Since the scope of the toolkit is very diverse (in fact it's your swiss knife of
 
 * [Coding convention and common namespaces](convention)
 * [Equal, HashCode and ToString](equal_hashcode_tostring)
-* System utilities
+* [System utilities](sys_util)
 * Types and instances
 * Array manipulation
 * Bool evaluation
