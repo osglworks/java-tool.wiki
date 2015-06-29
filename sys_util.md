@@ -20,3 +20,4 @@ int pos = versionStr.lastIndexOf('.');
 int version = Integer.parseInt(versionStr.substring(pos + 1));
 // new way
 int version = _.JAVA_VERSION
+```
