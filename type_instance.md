@@ -1,24 +1,33 @@
 ### Why tools for Class and instance?
 
-In simple words: I don't like checked exception and I view it as a liability to Java programming. The utilities for Class/Instance creation are built to remove the barrier
+In simple words: __I don't like checked exception and I see it as a liability to Java programming__. The utilities for Class/Instance creation are built to remove the barrier
 
-### Sample code
+### Loading class and creating instances
 
 Old way
 
 ```java
-Class<MyClass> clazz;
+Class<MyInterface> clazz;
 try {
-    clazz = (Class<MyClass>)Class.forName(cname);
+    clazz = (Class<MyInterface>)Class.forName(cname);
 } catch (ClassNotFoundException e) {
-    // now what?
+    // now what to do except throwing it out?
     throw new RuntimeException(e);
 }
-// do whatever you want on clazz
+MyInterface impl;
+try {
+    impl = clazz.newInstance();
+} catch (InstantiationException e) {
+    throw new RuntimeException(e);
+} catch (IllegalAccessException e) {
+    throw new RuntimeException(e);
+}
 ```
 
 New way
 
 ```java
-Class<?> clazz = _.classForName(cname);
+Class<MyInterface> clazz = _.classForName(cname);
+MyInterface impl = _.newInstance(clazz);
 ```
+
