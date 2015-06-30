@@ -22,6 +22,10 @@ namespace for the following classes/utilities:
 
 namespace for collection classes/utilities 
 
+### **E**
+
+namespace for Exception utilities
+
 ### **S**
 
 namespace for String utilities
