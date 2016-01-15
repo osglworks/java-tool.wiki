@@ -2,9 +2,9 @@ The three essential methods associated with Object class are `boolean equals(Obj
 
 OSGL Tool provides tool to save your time writing/using these methods
 
-### `boolean _.eq(Object, Object)`
+### `boolean $.eq(Object, Object)`
 
-The benefit of `_.eq()` utility is about the `null` handling:
+The benefit of `$.eq()` utility is about the `null` handling:
 
 Old way
 
@@ -17,32 +17,32 @@ if (o1 == o2 || o1 != null && o1.equals(o2)) {
 New way
 
 ```java
-if (_.eq(o1, o2)) {
+if ($.eq(o1, o2)) {
     // do something
 }
 ```
 
-#### `_.eq` variants
+#### `$.eq` variants
 
-`boolean _.ne(Object, Object)`
+`boolean $.ne(Object, Object)`
 
-This is an expressive way for negate `_.eq`, so instead of writing
+This is an expressive way for negate `$.eq`, so instead of writing
 
 ```java
-if (!_.eq(o1, o2)) {...}
+if (!$.eq(o1, o2)) {...}
 ```
 
 You can write more readable
 
 ```java
-if (_.ne(o1, o2)) {...}
+if ($.ne(o1, o2)) {...}
 ```
 
-`boolean _.eq2(Object, Object)`
+`boolean $.eq2(Object, Object)`
 
-If your objects are arrays, then you should use `_.eq2(Object, Object)` method which allows comparing the array elements
+If your objects are arrays, then you should use `$.eq2(Object, Object)` method which allows comparing the array elements
 
-### `int _.hc(...)`
+### `int $.hc(...)`
 
 Tool to make generating hash code easily. Suppose you have a `Contact` class with the following fields:
 
@@ -85,20 +85,20 @@ public int hashCode() {
 }
 ``` 
 
-With `_.hc` you do the same thing in a very expressive way:
+With `$.hc` you do the same thing in a very expressive way:
 
 ```java
 @Override
 public int hashCode() {
-    return _.hc(firstName, lastName, addr1, addr2, mobile, phone);
+    return $.hc(firstName, lastName, addr1, addr2, mobile, phone);
 }
 ```
 
-**Note** An additional benefit is you don't need to worry about arrays, `_.hc()` handles array greatly
+**Note** An additional benefit is you don't need to worry about arrays, `$.hc()` handles array greatly
 
-### `String _.toString(Object)`
+### `String $.toString(Object)`
 
-The simple thing about `_.toString(Object)` is `null` value handling. Instead of doing something like:
+The simple thing about `$.toString(Object)` is `null` value handling. Instead of doing something like:
 
 ```java
 String s = null == obj ? "" : obj.toString();
@@ -107,12 +107,12 @@ String s = null == obj ? "" : obj.toString();
 You go with:
 
 ```java
-String s = _.toString(obj);
+String s = $.toString(obj);
 ```
 
-#### `_.toString(Object)` Variants
+#### `$.toString(Object)` Variants
 
-`_.toString2(Object)`
+`$.toString2(Object)`
 
 This method should be used when `Object` might be array
 
