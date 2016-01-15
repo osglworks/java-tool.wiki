@@ -27,8 +27,8 @@ try {
 New way
 
 ```java
-Class<MyInterface> clazz = _.classForName(cname);
-MyInterface impl = _.newInstance(clazz);
+Class<MyInterface> clazz = $.classForName(cname);
+MyInterface impl = $.newInstance(clazz);
 ```
 
 ### Constructor with parameters
@@ -61,6 +61,6 @@ try {
 New way
 
 ```java
-Class<FooBase> clazz = _.classForName(cname);
-FooBase foo = _.newInstance(clazz, "name", 5);
+Class<FooBase> clazz = $.classForName(cname);
+FooBase foo = $.newInstance(clazz, "name", 5);
 ```
