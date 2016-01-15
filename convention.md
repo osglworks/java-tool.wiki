@@ -8,7 +8,7 @@ I am aware that many Java programmer especially those very senior person with tr
 
 I use several single or double characters to set up the namespace for classes/utilities/functions:
 
-### **The underscore [_]** 
+### **The dollar [$]** 
 
 namespace for the following classes/utilities:
 
